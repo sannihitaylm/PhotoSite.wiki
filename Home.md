@@ -52,15 +52,15 @@ The Application is working successfully
 
 ****SECTION 4:****
 
-Complete video showing all the below points:
+Video inclusive all the below points: https://www.youtube.com/watch?v=dG07tG1h-IY
 
-1. Shows the setup of EC2 instance with Ruby on Rails YouTube URL: 
+1. Shows the setup of EC2 instance with Ruby on Rails  
 
-2. Shows the setup of an EC2 instance with PhotoSite files on S3 URL 
+2. Shows the setup of an EC2 instance with PhotoSite files on S3 
 
-3. Shows AWS console where to deploy EC2 instance URL to AWS console where deploy EC2 instance:  
+3. Shows AWS console where to deploy EC2 instance URL to AWS console where deploy EC2 instance
 
-4. Browser bringing up PhotoSite 2 URLs now deployed on AWS and working : 
+4. Browser bringing up PhotoSite 2 URLs now deployed on AWS and working 
 
 
 ****SECTION 5: Special issue 1****
