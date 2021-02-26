@@ -2,7 +2,7 @@
 
 This project is a photo-sharing website that makes use of the server-side web application framework called the Ruby-on-Rails along with SQLite Database and deploying this into an Amazon EC2 instance via Docker along with Amazon S3 which stores the images in this application. Rails is a Model-View-Controller framework and it's mostly for the development of the user interfaces, this splits the logic into three Interlinked components.
 
-Ruby is easy to understand, general-purpose, and dynamic interpreted language. Whc=ich makes the programming of the web apps simpler and makes it possible to create complex websites. And Rails is a Ruby-based framework.
+Ruby is easy to understand, general-purpose, and dynamic interpreted language. Which makes the programming of the web apps simpler and makes it possible to create complex websites. And Rails is a Ruby-based framework.
 The purpose of creating this project is that it helps in the creation of a simple Photo Sharing site that will help tackle more intricate websites using a similar procedure.
 AWS EC2 IaaS(infrastructure as a service)is a web service that gives us the wiggle room for customization of the storage, processor, networking and this provides secure computing capacity in the cloud. IaaS is a better service compared to the others in this application since it gives users the flexibility so they can configure the virtual machine themselves. AWS S3(Simple Storage Service) is a storage service that is used to store data in buckets which helps for the easy access of objects from the cloud.
 
