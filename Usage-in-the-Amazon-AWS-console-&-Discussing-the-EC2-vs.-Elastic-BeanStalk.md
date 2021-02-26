@@ -2,7 +2,7 @@ Here are some screenshots of the usage in Amazon AWS.
 These graphs show the CPU Utilization, Dick reads, Disk writes, CPU credit usage, etc.
 
 3 PICS HERE----
-
+![1. Monitoring the usage](https://imgur.com/a/JJZUHCp)
 ******EC2 Vs. Elastic BeanStalk******
 
 ****Amazon EC2:****
