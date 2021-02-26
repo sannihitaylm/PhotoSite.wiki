@@ -27,7 +27,7 @@ Starting the process in the RubyMine IDE, we create 3 models called User, Photo,
 Link to display the output of the URLs
 https://github.com/sannihitaylm/PhotoSite/wiki/Section-1(Output-in-the-local-machine)
 
-Hosting photos on S3 bucket link:
+Hosting photos on S3 bucket link: https://www.youtube.com/watch?v=4ZT7BakpHUs 
 
 LINK that shows the creation of the EC2 configured instance.
 https://github.com/sannihitaylm/PhotoSite/wiki/Launching-the-AWS-EC2-instance
