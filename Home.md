@@ -45,7 +45,7 @@ https://github.com/sannihitaylm/PhotoSite/wiki/Deploying-PhotoSite-to-Docker-as-
 Screenshots of photosite application from AWS Ec2.
 https://github.com/sannihitaylm/PhotoSite/wiki/Screenshots-of-PhotoSite-application-from-AWS-EC2
 
-Showing the usage inside the Amazon AWS console:
+Showing the usage inside the Amazon AWS console: https://github.com/sannihitaylm/PhotoSite/wiki/Usage-in-the-Amazon-AWS-console-&-Discussing-the-EC2-vs.-Elastic-BeanStalk 
 
 
 ## **********SECTION 3:**********
