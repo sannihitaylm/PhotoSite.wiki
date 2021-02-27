@@ -59,13 +59,13 @@ The Application is working successfully
 
 Youtube video inclusive of all the below points: https://www.youtube.com/watch?v=dG07tG1h-IY
 
-1. Shows the setup of EC2 instance with Ruby on Rails  
+1. Shows the setup of EC2 instance with Ruby on Rails ****[Time Stamp: 15:43]****
 
 2. Shows the setup of an EC2 instance with PhotoSite files on S3 
 
 3. Shows AWS console where to deploy EC2 instance URL to AWS console where deploy EC2 instance
 
-4. Browser bringing up PhotoSite 2 URLs now deployed on AWS and working 
+4. Browser bringing up PhotoSite 2 URLs now deployed on AWS and working ****[Time Stamp: 27:29]****
 
 
 ## **********SECTION 5: Special issue 1**********
