@@ -1,4 +1,4 @@
-**********SECTION 1: Introduction and Purpose**********
+## **********SECTION 1: Introduction and Purpose**********
 
 This project is a photo-sharing website that makes use of the server-side web application framework called the Ruby-on-Rails along with SQLite Database and deploying this into an Amazon EC2 instance via Docker along with Amazon S3 which stores the images in this application. Rails is a Model-View-Controller framework and it's mostly for the development of the user interfaces, this splits the logic into three Interlinked components.
 
@@ -34,7 +34,7 @@ https://github.com/sannihitaylm/PhotoSite/wiki/Launching-the-AWS-EC2-instance
 
 Link for creating Docker locally: https://github.com/sannihitaylm/PhotoSite/wiki/Deploying-PhotoSite-to-Docker-as-a-Container
 
-**********SECTION 2:**********
+## **********SECTION 2:**********
 ****Demonstration of the working application(Deployed via Docker)****
 
 URL to show the Deploying of photosite to Docker container:
@@ -46,11 +46,11 @@ https://github.com/sannihitaylm/PhotoSite/wiki/Screenshots-of-PhotoSite-applicat
 Showing the usage inside the Amazon AWS console:
 
 
-**********SECTION 3:**********
+## **********SECTION 3:**********
 
 The Application is working successfully
 
-**********SECTION 4:**********
+## **********SECTION 4:**********
 
 Video inclusive all the below points: https://www.youtube.com/watch?v=dG07tG1h-IY
 
@@ -63,10 +63,10 @@ Video inclusive all the below points: https://www.youtube.com/watch?v=dG07tG1h-I
 4. Browser bringing up PhotoSite 2 URLs now deployed on AWS and working 
 
 
-**********SECTION 5: Special issue 1**********
+## **********SECTION 5: Special issue 1**********
 
 Link to show the solution for issue 1: https://github.com/sannihitaylm/PhotoSite/wiki/Issue1
 
-**********SECTION 6: Special issue 2**********
+## **********SECTION 6: Special issue 2**********
 
 Link to show the solution for issue 2: https://github.com/sannihitaylm/PhotoSite/wiki/Issue2
