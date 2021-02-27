@@ -41,6 +41,7 @@ Link for creating Docker locally: https://github.com/sannihitaylm/PhotoSite/wiki
 
 URL to show the Deploying of photosite to Docker container:
 https://github.com/sannihitaylm/PhotoSite/wiki/Deploying-PhotoSite-to-Docker-as-a-Container
+Youtube link: https://www.youtube.com/watch?v=FGca2C6uq28
 
 Screenshots of photosite application from AWS Ec2.
 https://github.com/sannihitaylm/PhotoSite/wiki/Screenshots-of-PhotoSite-application-from-AWS-EC2
