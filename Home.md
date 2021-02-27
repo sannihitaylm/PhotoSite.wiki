@@ -22,6 +22,7 @@ Starting the process in the RubyMine IDE, we create 3 models called User, Photo,
 **The two URLs that are created are:**
 
 **Localhost:3000/user/index**  -This shows the list of all users in the database.
+
 **Localhost:3000/user/photo/id**  -Returns web pages displaying all photos belonging to the user.
 
 Link to display the output of the URLs
