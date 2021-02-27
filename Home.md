@@ -70,8 +70,8 @@ Youtube video inclusive of all the below points: https://www.youtube.com/watch?v
 
 ## **********SECTION 5: Special issue 1**********
 
-Link to show the solution for issue 1: https://github.com/sannihitaylm/PhotoSite/wiki/Issue1
+Link to show the solution for issue 1: https://github.com/sannihitaylm/PhotoSite/wiki/Special-Issue-1
 
 ## **********SECTION 6: Special issue 2**********
 
-Link to show the solution for issue 2: https://github.com/sannihitaylm/PhotoSite/wiki/Issue2
+Link to show the solution for issue 2: https://github.com/sannihitaylm/PhotoSite/wiki/Special-Issue-2
