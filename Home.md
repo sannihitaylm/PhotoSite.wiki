@@ -57,7 +57,7 @@ The Application is working successfully
 
 ## **********SECTION 4:**********
 
-Youtube video inclusive all the below points: https://www.youtube.com/watch?v=dG07tG1h-IY
+Youtube video inclusive of all the below points: https://www.youtube.com/watch?v=dG07tG1h-IY
 
 1. Shows the setup of EC2 instance with Ruby on Rails  
 
