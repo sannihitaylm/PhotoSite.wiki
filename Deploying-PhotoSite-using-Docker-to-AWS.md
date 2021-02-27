@@ -28,6 +28,26 @@ In order the deploy the PhotoSite application to AWS using docker, the following
 
 5) The following are the commands that need to be entered into the Amazon Linux AMI so we can connect to docker from the Amazon AWS. ****sudo yum update -y. sudo yum install docker. sudo service docker start. sudo usermod -a -G docker ec2-user.****
 
+![Screen Shot 2021-02-26 at 7 06 14 PM](https://user-images.githubusercontent.com/65356966/109373869-5ac83680-7866-11eb-9ae9-e2314c0a0f18.png)
+
+![Screen Shot 2021-02-26 at 7 06 55 PM](https://user-images.githubusercontent.com/65356966/109373872-5d2a9080-7866-11eb-8217-629e4e1b07f0.png)
+
+![Screen Shot 2021-02-26 at 7 07 13 PM](https://user-images.githubusercontent.com/65356966/109373877-60be1780-7866-11eb-8fb6-3f49394de4d0.png)
+
+6) Finally, the IPV4 address in the instance summary previously should be copied again and pasted in the browser section since the EC2 instance is connected to docker.
+
+![Screen Shot 2021-02-26 at 7 13 03 PM](https://user-images.githubusercontent.com/65356966/109373944-b0044800-7866-11eb-915e-5ab3e647fbd3.png)
+
+![Screen Shot 2021-02-26 at 7 13 46 PM](https://user-images.githubusercontent.com/65356966/109373982-ee016c00-7866-11eb-82c7-22732cc0a13b.png)
+
+7) Here is the output of it. The rest of the output is in this link: https://github.com/sannihitaylm/PhotoSite/wiki/Screenshots-of-PhotoSite-application-from-AWS-EC2
+
+![Screen Shot 2021-02-26 at 7 14 20 PM](https://user-images.githubusercontent.com/65356966/109374008-27d27280-7867-11eb-80de-c3e7b9a35362.png)
+
+![Screen Shot 2021-02-26 at 7 14 44 PM](https://user-images.githubusercontent.com/65356966/109374011-2a34cc80-7867-11eb-8aaa-ca71e8972036.png)
+
+
+
 
 
 
