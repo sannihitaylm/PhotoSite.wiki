@@ -1,4 +1,4 @@
-Creating and launching the EC2 instance: LINK
+Creating and launching the EC2 instance:
 
 1. Firstly, put in all your credentials and login to the AWS Educate.
 2. Navigate to the AWS Management Console and click on EC2 under the services.
