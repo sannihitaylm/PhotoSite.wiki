@@ -27,7 +27,7 @@ Starting the process in the RubyMine IDE, we create 3 models called User, Photo,
 
 Link to display the output of the URLs
 https://github.com/sannihitaylm/PhotoSite/wiki/Ruby-on-Rails-application(Two-URLS) 
-YouTube link: https://www.youtube.com/watch?v=yx7soRfTtD8
+Ruby on Rails working application YouTube link: https://www.youtube.com/watch?v=yx7soRfTtD8
 
 ### **************Hosting photos on S3 bucket link:************** https://www.youtube.com/watch?v=4ZT7BakpHUs 
 
