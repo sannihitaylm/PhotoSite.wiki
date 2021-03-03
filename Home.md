@@ -29,7 +29,7 @@ Link to display the output of the URLs
 https://github.com/sannihitaylm/PhotoSite/wiki/Ruby-on-Rails-application(Two-URLS) 
 YouTube link: https://www.youtube.com/watch?v=yx7soRfTtD8
 
-**************Hosting photos on S3 bucket link: https://www.youtube.com/watch?v=4ZT7BakpHUs **************
+### **************Hosting photos on S3 bucket link:************** https://www.youtube.com/watch?v=4ZT7BakpHUs 
 
 LINK that shows the creation of the EC2 configured instance.
 https://github.com/sannihitaylm/PhotoSite/wiki/Launching-the-AWS-EC2-instance
