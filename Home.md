@@ -35,7 +35,7 @@ LINK that shows the creation of the EC2 configured instance.
 https://github.com/sannihitaylm/PhotoSite/wiki/Launching-the-AWS-EC2-instance
 Youtube link: https://www.youtube.com/watch?v=kpeqoJ9CYkU
 
-Link for creating Docker locally: https://github.com/sannihitaylm/PhotoSite/wiki/Deploying-PhotoSite-to-Docker-as-a-Container
+Link for creating Docker contianer: https://github.com/sannihitaylm/PhotoSite/wiki/Deploying-PhotoSite-to-Docker-as-a-Container
 Youtube link: https://www.youtube.com/watch?v=ytbeIjg6pFg&t=1s
 
 ## **********SECTION 2:**********
